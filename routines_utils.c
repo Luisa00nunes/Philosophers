@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   routines_utils.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ldos_sa2 <ldos-sa2@student.42.rio>         +#+  +:+       +#+        */
+/*   By: ldos-sa2 <ldos-sa2@student.42.rio>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/21 04:49:37 by ldos_sa2          #+#    #+#             */
-/*   Updated: 2025/11/21 05:57:50 by ldos_sa2         ###   ########.fr       */
+/*   Updated: 2025/11/21 12:32:08 by ldos-sa2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ void	print_mutex(t_philo *ph, char *msg)
 	pthread_mutex_unlock(&ph->table->stop);
 }
 
-static void	check_death(t_philo *philo)
+void	check_death(t_philo *philo)
 {
 	pthread_mutex_lock(&philo->table->stop);
 	if (philo->table->signal == 1)
@@ -43,7 +43,7 @@ static void	check_death(t_philo *philo)
 
 void	check_ate(t_table *t)
 {
-	int	i;
+	int		i;
 	long	time;
 
 	i = 0;
@@ -58,5 +58,5 @@ void	check_ate(t_table *t)
 			return ;
 		}
 		i++;
-		}
+	}
 }

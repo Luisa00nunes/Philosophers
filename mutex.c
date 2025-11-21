@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   mutex.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ldos_sa2 <ldos-sa2@student.42.rio>         +#+  +:+       +#+        */
+/*   By: ldos-sa2 <ldos-sa2@student.42.rio>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/19 08:12:05 by ldos_sa2          #+#    #+#             */
-/*   Updated: 2025/11/19 09:47:16 by ldos_sa2         ###   ########.fr       */
+/*   Updated: 2025/11/21 09:32:50 by ldos-sa2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,7 @@ void	init_mutex(t_table *table)
 	pthread_mutex_init(&table->eaten, NULL);
 	pthread_mutex_init(&table->stop, NULL);
 }
+
 void	destroy_mutex(t_table *table)
 {
 	int	i;

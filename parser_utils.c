@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parser_utils.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ldos_sa2 <ldos-sa2@student.42.rio>         +#+  +:+       +#+        */
+/*   By: ldos-sa2 <ldos-sa2@student.42.rio>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/08 16:13:16 by ldos_sa2          #+#    #+#             */
-/*   Updated: 2025/11/19 07:29:59 by ldos_sa2         ###   ########.fr       */
+/*   Updated: 2025/11/21 09:33:57 by ldos-sa2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ int	ft_isd(char *c)
 	int	i;
 
 	i = 0;
-	while(c[i])
+	while (c[i])
 	{
 		if (c[i] < '0' || c[i] > '9')
 			return (0);
@@ -30,7 +30,7 @@ long int	ft_atol(const char *nptr)
 {
 	long int	i;
 	long int	res;
-	int	sign;
+	int			sign;
 
 	i = 0;
 	res = 0;
